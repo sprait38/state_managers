@@ -1,0 +1,111 @@
+.container {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button {
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background-color: rgba(112, 76, 182, 0.1);
+  color: inherit;
+}
+
+.button:hover {
+  border-color: rgba(112, 76, 182, 0.4);
+}
+
+.button.active {
+  border-color: rgb(112, 76, 182);
+  background-color: rgba(112, 76, 182, 0.2);
+}
+
+.label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.colorPicker {
+  width: 50px;
+  height: 40px;
+  padding: 2px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.colorPicker:hover {
+  border-color: rgb(112, 76, 182);
+}
+
+.presetColors {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.colorButton {
+  width: 60px;
+  height: 60px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.colorButton:hover {
+  transform: scale(1.1);
+  border-color: rgb(112, 76, 182);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.colorButtonText {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 10px;
+  padding: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.colorButton:hover .colorButtonText {
+  opacity: 1;
+}
+
+.info {
+  margin-top: 15px;
+  padding: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 14px;
+}
+
+.info code {
+  padding: 2px 4px;
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
